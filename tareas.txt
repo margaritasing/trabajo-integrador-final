@@ -1,0 +1,5 @@
+2|Completar proyecto integrador|true|2025-09-30
+3|Leer documentación de Spring Boot|true|2025-10-15
+4|Hacer ejercicios de algoritmos|false|null
+5|Revisar código con el equipo|true|null
+6|probando el flujo|true|null
